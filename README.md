@@ -21,3 +21,7 @@
 如果要使用这个项目要注意什么
 1、文件路径的格式并没有适配linux,所以linux上运行会出现一点问题。
 2、使用qt5开发的。
+<img width="1088" height="721" alt="image5" src="https://github.com/user-attachments/assets/ec447bd8-3451-4214-9181-4fdb6ed2472c" />
+<img width="1088" height="721" alt="image1" src="https://github.com/user-attachments/assets/0def1e78-23e2-4dc9-b51e-a8b9800f4c94" />
+<img width="1088" height="721" alt="image3" src="https://github.com/user-attachments/assets/72ee5250-a053-434f-ae93-e16472402507" />
+<img width="1088" height="721" alt="image4" src="https://github.com/user-attachments/assets/34485355-7e8f-4ba7-b029-b930ca9dffba" />
